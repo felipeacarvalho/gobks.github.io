@@ -561,6 +561,19 @@ p { font-size: 0.97rem; }
 .form-cta-box p  { color: var(--text-muted); margin-bottom: 30px; }
 .form-cta-box > * { position: relative; }
 
+/* ── Form selector ── */
+.form-switch {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 28px;
+  position: relative;
+  z-index: 1;
+}
+.form-cta-box .form-switch,
+.tally-embed-wrapper .form-switch { margin-bottom: 0; }
+
 /* ── Tally embed wrapper ── */
 .tally-embed-wrapper { padding: 40px 44px; }
 
